@@ -1,4 +1,4 @@
-# CLONE.md : what to do after you've cloned this repo.
+# git ssh signing.
 
 Three things
 1. gpg is complcated, use ssh.
@@ -6,7 +6,6 @@ Three things
 3. Use ssh-agent, and avoid harvesting of private keys.
 
 Author uses keepassxc to manage the ssh keys, YMMV
-
 
 
 # pre setup / Assumptions
